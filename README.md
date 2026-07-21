@@ -3,14 +3,14 @@
 ## Objective
 Analyse a ransomware infection, identify execution chain, and recommend containment and remediation steps.
 
-## Tools Used
-Splunk, Sysmon, Process Hacker, Procmon, Wireshark, Volatility
+## Technology stack
+Splunk Enterprise Security, Yara, MISP,Volatility, Wireshark, zeek
 
 ## Steps Taken
 Reviewed Splunk logs for suspicious process activity.
 Identified initial execution via a malicious attachment.
-Used Sysmon logs to track process creation and registry changes.
-Analysed behaviour using Procmon and Process Hacker.
+Ran the hashsum through VirusTotal and confirmed a trojanized version of the ApacheBench (ab.exe) utility. .
+Analysed behaviour using Splunk
 Captured network traffic with Wireshark.
 Performed memory analysis using Volatility.
 Mapped activity to MITRE ATT&CK techniques.
